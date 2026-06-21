@@ -1,43 +1,97 @@
 # E-Commerce Demand Prediction
 
-This project focuses on predicting product demand using e-commerce sales data. It uses Python and machine learning techniques to analyze sales patterns and build a model that can estimate demand based on the available dataset.
+A machine learning project that analyzes historical e-commerce sales data and predicts future product demand. The project includes data preprocessing, exploratory data analysis, visualization, and forecasting using Linear Regression and Random Forest models.
 
-## Project Overview
+## Features
 
-Demand prediction is useful in e-commerce for understanding sales trends, planning inventory, and supporting business decisions. In this project, the dataset is preprocessed, analyzed, and used to train a predictive model.
+- Data preprocessing and feature engineering
+- Monthly sales trend analysis
+- Top-selling products analysis
+- Regional sales and profit analysis
+- Seasonal demand analysis
+- Demand forecasting using machine learning
+- Model performance comparison
 
-## Files in this Project
+## Technologies Used
 
-* `demand_prediction.py` – main Python script for preprocessing, training, and prediction
-* CSV dataset – used for model training and analysis
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
 
-## Tools & Libraries Used
+## Dataset
 
-* Python
-* Pandas
-* NumPy
-* Scikit-learn
-* Matplotlib / Seaborn *(if used in the project)*
+The dataset contains e-commerce transaction data with the following attributes:
 
-## How to Run
+- Order Date
+- Product Name
+- Category
+- Region
+- Sales
+- Profit
 
-1. Install the required libraries:
+Additional features such as Month, Year, and lagged sales values were created during preprocessing.
 
-   ```bash id="xglg6x"
-   pip install pandas numpy scikit-learn matplotlib seaborn
-   ```
+## Exploratory Data Analysis
 
-2. Run the Python file:
+The project performs:
 
-   ```bash id="5vz3zj"
-   python demand_prediction.py
-   ```
+- Monthly sales trend visualization
+- Top 10 products by sales analysis
+- Regional sales and profit comparison
+- Seasonal sales pattern analysis
 
-## Purpose
+## Machine Learning Models
 
-This project was built to practice machine learning on an e-commerce use case and understand how demand prediction can be applied to sales data.
+### Linear Regression
+
+- MAE: 2361.70
+- R² Score: 0.188
+
+### Random Forest Regressor
+
+- MAE: 2201.17
+- R² Score: 0.286
+
+## Results
+
+| Model | MAE | R² Score |
+|--------|--------|--------|
+| Linear Regression | 2361.70 | 0.188 |
+| Random Forest Regressor | 2201.17 | 0.286 |
+
+The Random Forest model achieved better forecasting performance with lower prediction error and a higher R² score.
+
+## Installation
+
+```bash
+git clone https://github.com/rishikeshmk/ecommerce-demand-prediction.git
+cd ecommerce-demand-prediction
+```
+
+Install dependencies:
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn
+```
+
+## Usage
+
+```bash
+python demand_prediction.py
+```
+
+## Project Structure
+
+```text
+ecommerce-demand-prediction/
+├── demand_prediction.py
+├── ecommerce_data.csv
+└── README.md
+```
 
 ## Author
 
-**Rishikesh M K**
-B.Sc. Artificial Intelligence & Data Science Student
+Rishikesh MK
